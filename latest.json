@@ -1,0 +1,14 @@
+{
+  "name": "DIALMASS",
+  "description": "A mailing list with the Internet address of everybody on your BBS",
+  "version": "2.0.1",
+  "tag": "DIALMASS-v2.0.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialmass-releases/releases/download/DIALMASS-v2.0.1/DIALMASS-v2.0.1-Setup.exe",
+  "setup_size": 493955,
+  "zip": "https://github.com/Dialsoft/dialmass-releases/releases/download/DIALMASS-v2.0.1/DIALMASS-v2.0.1.zip",
+  "zip_size": 227622,
+  "release": "https://github.com/Dialsoft/dialmass-releases/releases/tag/DIALMASS-v2.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialmass-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialmass-releases/main/INSTALL.TXT"
+}
