@@ -1,0 +1,73 @@
+DIALMASS  Internet Mass Mail List for The Major BBS v10   Install Guide  v2.0.1
+============================================================================
+
+Keeps a mailing list with the Internet address of every account on your BBS.
+Write one message to @IMASS and everybody on the list gets it.
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10) with its Messaging Engine
+  (GALME) and SMTP Services (GALSMTP).  Both are part of v10.  Internet mail
+  has to work on the BBS, because the messages go out as Internet mail.
+- Nothing else is installed.  No keys, codes or trial period.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALMASS-v2.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Upgrading?  Copy C:\BBSV10\DIALMASS.MSG to C:\BBSV10\DIALMASS\OLD.MSG and
+   delete C:\BBSV10\DIALMASS.MCV.
+3. Unzip DIALMASS-v2.0.1.zip into C:\BBSV10, keeping the folders.
+4. Upgrading and want to keep your CNF edits?  In C:\BBSV10 run:
+     DIALMASS\DIALMRG DIALMASS\OLD.MSG DIALMASS.MSG DIALMASS.MSG
+5. Start the BBS.
+
+NO MENU PAGE NEEDED
+DIALMASS loads by itself when the BBS starts.  The Audit Trail shows
+DIALMASS LOADED, and a little later DIALMASS LIST UPDATED with the number of
+addresses.
+
+USING IT
+- Write to everybody: send an e-mail to @IMASS.  You need the key SYSOP
+  (option LISTKEY).
+- See the state of the list: type /MASSMAIL as Sysop.
+- Update it now: /MASSMAIL REBUILD
+- Take somebody off it: /MASSMAIL OFF User-ID   (back on: /MASSMAIL ON User-ID)
+- Users type /MASSMAIL to see whether they are on the list, /MASSMAIL OFF to
+  leave it and /MASSMAIL ON to join it again.
+
+If you already have a list called @IMASS that you filled yourself, choose
+another name first (option LISTNAME): DIALMASS replaces what is in it.
+
+All options are explained in DIALMASS\DIALMASS-Manual.pdf.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALMASS.DLL   the module
+    DIALMASS.MDF   module definition
+    DIALMASS.MSG   options and texts (the BBS builds DIALMASS.MCV from it)
+In C:\BBSV10\DIALMASS (everything else):
+    DIALMASS.TXT   this guide          DIALMASS.RLN  release notes
+    DIALMASS-Manual.pdf  the manual
+    DIALMRG.EXE    keeps your edits on an upgrade
+    DIALUNIN.EXE   uninstaller (installer version only)
+Created by the module:
+    DIALMASS.OUT   User-IDs of the users who left the list
+
+TESTING
+Every build runs the module on a simulated BBS, including the things that can
+go wrong (disk full, list in use, no Internet mail).  This version has not run
+on a real board yet.
+
+SOURCES
+DIALMASS.CPP by Jack Alvrus (2000); MBBS v10 Server Developer's Guide and
+module SDK.
+
+CREDITS
+First version (2000) by Jack Alvrus for Dialsoft.
+Version 2 by Marc (Dialsoft) and Claude (Anthropic AI).
